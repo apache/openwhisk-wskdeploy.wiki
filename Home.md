@@ -17,6 +17,7 @@ Welcome to the whisktool wiki!
 
 ###Deploy a service
 `wsktool deploy -p /User/myProject -m /manifestPath -d /deploymentFilePath`
+
 -p Optional path to project.  Default: current directory
 -m Optional path to manifest file.  Default: look in current directory
 -d Optional path to deployment file. Default: look in current directory
