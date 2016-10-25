@@ -22,8 +22,10 @@ Welcome to the whisktool wiki!
 * -d Optional path to deployment file. Default: look in current directory
 
 Not sure we need this, but we could also have the ability to pick and choose pieces of the deployment. So something like:
+
 `wsktool deploy -a actionName -m /manifestPath -d /deploymentFilePath`
 This deploys an action.
+
 `wsktool deploy --package pacakgeName -m /manifestPath -d /deploymentFilePath`
 This deploys everything in a package
 
