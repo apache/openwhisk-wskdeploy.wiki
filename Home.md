@@ -26,10 +26,10 @@ This deploys an action.
 This deploys everything in a package
 
 ###Remove a service
-wsktool remove -p /User/myProject -/manifestPath -d /deploymentFilePath
+`wsktool remove -p /User/myProject -/manifestPath -d /deploymentFilePath`
 
 ###Generate an empty template
-wsktool init -n projectName -p /User/projectDir  (we'll need more flags here to set namespace, etc)
+`wsktool init -n projectName -p /User/projectDir`  (we'll need more flags here to set namespace, etc)
 
 ## Defaults
 
