@@ -3,10 +3,10 @@
 An OpenWhisk project/service/application consists of:
 
 * a collection of files containing source code for serverless actions
-* a manifest file that declares OpenWhisk entities (actions, triggers, rules) and their relationships, metadata about the service, dependencies on other github related projects
-  ** proposed names: `manifest.yml`, `serverless.yml`
+* a manifest file that declares OpenWhisk entities (actions, triggers, rules) and their relationships, metadata about the service, dependencies on other github related projects, triggers that are tied to event feeds
+   * proposed names: `manifest.yml`, `serverless.yml`
 * a deployment file that declares parameter bindings and other specific deployment values
-  ** propose name: `deployment.yml`
+   * propose name: `deployment.yml`
 There is a potential set of defaults that can be make some items above optional (see below)
 
 ##Proposed `wsktool` commands:
