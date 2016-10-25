@@ -13,12 +13,14 @@ Welcome to the whisktool wiki!
   - establish structure for code to run as CLI
 
 
-Potential wsktool commands:
+##Potential wsktool commands:
 
-Deploy and remove
+###Deploy a service
 wsktool deploy -p /User/myProject -m /manifestPath -d /deploymentFilePath
 wsktool deploy -f functionName -m /manifestPath -d /deploymentFilePath (?)
 
-Remove a project
+###Remove a service
 wsktool remove -p /User/myProject -/manifestPath -d /deploymentFilePath
 
+###Generate an empty template
+wsktool init -n projectName -p /User/projectDir  (we'll need more flags here to set namespace, etc)
