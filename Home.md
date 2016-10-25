@@ -1,19 +1,14 @@
-Welcome to the whisktool wiki!
+#Welcome to the WhiskTool Wiki!
 
-(just some initial thoughts)
-- Initial things to investigate
+An OpenWhisk project/service/application consists of:
 
-  - Whisk CLI is based on cobra: https://github.com/spf13/cobra
+* a collection of files containing source code for serverless actions
+* a manifest file that declares OpenWhisk entities (actions, triggers, rules) and their relationships, metadata about the service, dependencies on other github related projects
+* a deployment file that declares parameter bindings and other specific deployment values
 
-  - yaml (go) package for processing YAML files
+There is a potential set of defaults that can be make some items above optional (see below)
 
-  - re-usability of OpenWhisk go CLI libraries
-     - the i8n stuff in the Go CLI should be re-used
-
-  - establish structure for code to run as CLI
-
-
-##Potential wsktool commands:
+##Proposed `wsktool` commands:
 
 ###Deploy a service
 `wsktool deploy -p /User/myProject -m /manifestPath -d /deploymentFilePath`
