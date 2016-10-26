@@ -1,0 +1,2 @@
+Weekly conference meeting
+Slack channel
