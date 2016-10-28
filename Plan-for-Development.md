@@ -6,7 +6,7 @@
 
 ## Plan
 ### Iteration 1 ( Oct.31 ~ Nov.11 )
-* Set up build and test structure.
+* Set up build/test code structure and enable travis CI.
 * Parse deployment.yml and manifest.yaml.
 * Implement func to add/update/delete packages by invoking OpenWhisk APIs
 * Implement func to add/update/delete actions by invoking OpenWhisk APIs
@@ -27,7 +27,7 @@
 * Implement "wsktool delete" to delete testcase3
 
 ### Backlogs
-* Set up build and test structure.
+* Set up build/test code structure and enable travis CI.
 * Set up command line structure.(Done)
 * Parse deployment.yml and manifest.yaml.
 * Define three test cases.
