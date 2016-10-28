@@ -1,0 +1,43 @@
+# Plan for Development
+
+## The principles of development
+1. We use agile practices. An iteration lasts for 2 weeks. 
+1. We use test driven practise. Unit tests should be created before coding.
+
+## Plan
+### Iteration 1 ( Oct.31 ~ Nov.11 )
+* Set up build and test structure.
+* Parse deployment.yml and manifest.yaml.
+* Implement func to add/update/delete packages by invoking OpenWhisk APIs
+* Implement func to add/update/delete actions by invoking OpenWhisk APIs
+* Implement func to add/update/delete triggers by inovking OW APIs
+* Implement func to add/update/delete rules by invoking OW APIs
+* Implement "wsktool deploy" to deploy testcase1
+### Iteration 2 ( Nov.14 ~ Nov.25 )
+* Implement "wsktool deploy" to deloy testcase2
+* Implement func to add/update/delete feeds by inovking OW APIs
+* Implement "wsktool deploy" to deloy testcase3
+* Documents
+### Iteration 3 ( Nov.28 ~ Dec.9 )
+* Implement "wsktool init"
+* Implement "wsktool delete" to delete testcase1
+* Implement "wsktool delete" to delete testcase2
+* Implement "wsktool delete" to delete testcase3
+
+### Backlog
+* Set up build and test structure.
+* Set up command line structure.(Done)
+* Parse deployment.yml and manifest.yaml.
+* Define three test cases.
+* Implement func to add/update/delete packages by invoking OpenWhisk APIs
+* Implement func to add/update/delete actions by invoking OpenWhisk APIs
+* Implement "wsktool deploy" to deploy testcase1
+* Implement func to add/update/delete triggers by inovking OW APIs
+* Implement func to add/update/delete rules by invoking OW APIs
+* Implement "wsktool deploy" to deloy testcase2
+* Implement func to add/update/delete feeds by inovking OW APIs
+* Implement "wsktool deploy" to deloy testcase3
+* Implement "wsktool init"
+* Implement "wsktool delete" to delete testcase1
+* Implement "wsktool delete" to delete testcase2
+* Documentation
