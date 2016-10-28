@@ -13,18 +13,20 @@
 * Implement func to add/update/delete triggers by inovking OW APIs
 * Implement func to add/update/delete rules by invoking OW APIs
 * Implement "wsktool deploy" to deploy testcase1
+
 ### Iteration 2 ( Nov.14 ~ Nov.25 )
 * Implement "wsktool deploy" to deloy testcase2
 * Implement func to add/update/delete feeds by inovking OW APIs
 * Implement "wsktool deploy" to deloy testcase3
 * Documents
+
 ### Iteration 3 ( Nov.28 ~ Dec.9 )
 * Implement "wsktool init"
 * Implement "wsktool delete" to delete testcase1
 * Implement "wsktool delete" to delete testcase2
 * Implement "wsktool delete" to delete testcase3
 
-### Backlog
+### Backlogs
 * Set up build and test structure.
 * Set up command line structure.(Done)
 * Parse deployment.yml and manifest.yaml.
