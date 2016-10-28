@@ -8,15 +8,15 @@
 ### Iteration 1 ( Oct.31 ~ Nov.11 )
 * Set up build/test code structure and enable travis CI.
 * Parse deployment.yml and manifest.yaml.
-* Implement func to add/update/delete packages by invoking OpenWhisk APIs
-* Implement func to add/update/delete actions by invoking OpenWhisk APIs
-* Implement func to add/update/delete triggers by inovking OW APIs
-* Implement func to add/update/delete rules by invoking OW APIs
+* Implement func to update/delete packages by invoking OpenWhisk APIs
+* Implement func to update/delete actions by invoking OpenWhisk APIs
+* Implement func to update/delete triggers by inovking OW APIs
+* Implement func to update/delete rules by invoking OW APIs
 * Implement "wsktool deploy" to deploy testcase1
 
 ### Iteration 2 ( Nov.14 ~ Nov.25 )
 * Implement "wsktool deploy" to deloy testcase2
-* Implement func to add/update/delete feeds by inovking OW APIs
+* Implement func to update/delete feeds by inovking OW APIs
 * Implement "wsktool deploy" to deloy testcase3
 * Documents
 
@@ -31,13 +31,13 @@
 * Set up command line structure.(Done)
 * Parse deployment.yml and manifest.yaml.
 * Define three test cases.
-* Implement func to add/update/delete packages by invoking OpenWhisk APIs
-* Implement func to add/update/delete actions by invoking OpenWhisk APIs
+* Implement func to update/delete packages by invoking OpenWhisk APIs
+* Implement func to update/delete actions by invoking OpenWhisk APIs
 * Implement "wsktool deploy" to deploy testcase1
-* Implement func to add/update/delete triggers by inovking OW APIs
-* Implement func to add/update/delete rules by invoking OW APIs
+* Implement func to update/delete triggers by inovking OW APIs
+* Implement func to update/delete rules by invoking OW APIs
 * Implement "wsktool deploy" to deloy testcase2
-* Implement func to add/update/delete feeds by inovking OW APIs
+* Implement func to update/delete feeds by inovking OW APIs
 * Implement "wsktool deploy" to deloy testcase3
 * Implement "wsktool init"
 * Implement "wsktool delete" to delete testcase1
