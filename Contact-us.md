@@ -2,15 +2,19 @@
 
 ## Develop meetings
 We organize weekly meetings in 2 alternative time slots to discuss the development issues.
-**Meeting time 1**: 
-21:00pm US Central Time, Tuesday
-10:00am Beijing Time, Wednesday
-**Meet time 2**:
-08:00am US Central Time, Tuesday
-09:00pm Beijing Time, Wednesday
 
-### Nov 2
-Topics:
+**Meeting time 1**: 
+* 21:00pm US Central Time, Tuesday
+* 10:00am Beijing Time, Wednesday
+
+**Meet time 2**:
+* 08:00am US Central Time, Tuesday
+* 09:00pm Beijing Time, Wednesday
+
+### Next meeting on Nov 8
+< propose your topics here >
+
+### Topics on Nov 1
 * Review the dev plan
 * Review Paul's proposal
 * Review test case 1 & 2
