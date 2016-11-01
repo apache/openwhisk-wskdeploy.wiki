@@ -1,7 +1,7 @@
 # How to contact us
 
 ## Develop meetings
-We organize weekly meetings in 2 alternative time slots to discuss the development issues.
+We organize weekly meetings in 2 alternative time slots to discuss the development issues. If you want to attend, send email to Matt Rutkowski (mrutkows@us.ibm.com).
 
 **Meeting time 1**: 
 * 21:00pm US Central Time, Tuesday
@@ -9,7 +9,7 @@ We organize weekly meetings in 2 alternative time slots to discuss the developme
 
 **Meet time 2**:
 * 08:00am US Central Time, Tuesday
-* 09:00pm Beijing Time, Wednesday
+* 09:00pm Beijing Time, Tuesday
 
 ### Next meeting on Nov 8
 < propose your topics here >
