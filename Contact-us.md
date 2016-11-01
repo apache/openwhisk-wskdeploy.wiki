@@ -1,0 +1,19 @@
+# How to contact us
+
+## Develop meetings
+We organize weekly meetings in 2 alternative time slots to discuss the development issues.
+**Meeting time 1**: 
+21:00pm US Central Time, Tuesday
+10:00am Beijing Time, Wednesday
+**Meet time 2**:
+08:00am US Central Time, Tuesday
+09:00pm Beijing Time, Wednesday
+
+### Nov 2
+Topics:
+* Review the dev plan
+* Review Paul's proposal
+* Review test case 1 & 2
+
+## Slack channel
+https://ibm-cloudplatform.slack.com/messages/whisk-pkg-tool/
