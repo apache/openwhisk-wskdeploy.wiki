@@ -7,14 +7,15 @@
 ## Plan
 ### Iteration 1 ( Oct.31 ~ Nov.11 )
 * Set up build/test code structure and enable travis CI.
-* Parse deployment.yml and manifest.yaml.
+* Parse manifest.yaml.
 * Implement func to update/delete packages by invoking OpenWhisk APIs
 * Implement func to update/delete actions by invoking OpenWhisk APIs
+* Implement "wsktool deploy" to deploy testcase1
 * Implement func to update/delete triggers by inovking OW APIs
 * Implement func to update/delete rules by invoking OW APIs
-* Implement "wsktool deploy" to deploy testcase1
 
 ### Iteration 2 ( Nov.14 ~ Nov.25 )
+* Parse deployment.yml.
 * Implement "wsktool deploy" to deloy testcase2
 * Implement func to update/delete feeds by inovking OW APIs
 * Implement "wsktool deploy" to deloy testcase3
