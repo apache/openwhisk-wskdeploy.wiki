@@ -33,6 +33,23 @@ This deploys everything in a package
 
 ## Defaults
 
+The wsktool can use some conventions to install code on behalf of the developer.  This "default" mode can be switched on and off.  When off, the tool operates only on what it reads from the manifest and deployment files.  When on, some conventions can be used which may reduce the items in the manifest file.  The main example of this is for packages and actions.  For example, imagine the following directory structure
+
+```
+- root
+   |_ action1.js                      // JS action in default package
+   |_ action_source_code.swift        // Swift action in default package
+   |_ mypackage1                      // package 
+          |_action2.js                // action installed as mypackage1/action2
+   |_ mypackage2
+          |_action3.swift             // action installed as mypackage2/action3
+          
+```
+
+* Actions will be installed for each source code file using the filename as the action name.  The file extension indicate the desired runtime.
+* Directories underneath src indicate packages.  The package name is the directory name
+* Source code inside package directories are installed as members of the package
+
 ### Proposal:
 - The tool should be installed alongside the CLI, so we can look in ~/.wskprops for user credentials, default namespace, apiHost.
 - A minimal project is a directory that contains a single source code file, e.g. helloWorld.swift and (?) manifest/deployment combination
