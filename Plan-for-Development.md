@@ -9,6 +9,7 @@
 * Set up code structure, enable build/test and enable travis CI. ([Issue #16](https://github.com/openwhisk/wsktool/issues/16)David)
 * Parse manifest.yaml. ([Issue #18](https://github.com/openwhisk/wsktool/issues/18) Daisy)
 * Handle .wskprops ( Paul )
+* Create an apiClient that integrates with the go-whisk package ([Issue #4](https://github.com/openwhisk/wsktool/issues/4) Paul)
 * Implement func to update/delete packages by invoking OpenWhisk APIs
 * Implement func to update/delete actions by invoking OpenWhisk APIs
 * Implement "wsktool deploy" to deploy testcase1
