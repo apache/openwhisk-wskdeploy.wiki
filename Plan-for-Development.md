@@ -46,3 +46,15 @@
 * Implement "wsktool delete" to delete testcase1
 * Implement "wsktool delete" to delete testcase2
 * Documentation
+
+## Epic
+#### 1. An end user can deploy a package with a command line
++ 1.1 The user deploys an action with a command line
++ 1.2 The user deploys a trigger with a command line
++ 1.3 The user deploys a rule with a command line
+
+#### 2. An end user can delete a package with a command line
+
+#### 3. An end user can update a package with a command line
+
+#### 4. An end user can initiate a package folder with a command line
