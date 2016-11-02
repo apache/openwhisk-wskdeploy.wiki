@@ -6,8 +6,8 @@
 
 ## Plan
 ### Iteration 1 ( Oct.31 ~ Nov.11 )
-* Set up code structure, enable build/test and enable travis CI. (David)
-* Parse manifest.yaml. (Daisy)
+* Set up code structure, enable build/test and enable travis CI. ([Issue #16](https://github.com/openwhisk/wsktool/issues/16)David)
+* Parse manifest.yaml. ([Issue #18](https://github.com/openwhisk/wsktool/issues/18) Daisy)
 * Handle .wskprops ( Paul )
 * Implement func to update/delete packages by invoking OpenWhisk APIs
 * Implement func to update/delete actions by invoking OpenWhisk APIs
@@ -32,7 +32,7 @@
 * Set up build/test code structure and enable travis CI.
 * Set up command line structure.(Done)
 * Parse deployment.yml and manifest.yaml.
-* Define three test cases.
+* Define three test cases. ([Issue #12](https://github.com/openwhisk/wsktool/issues/12) Daisy)
 * Implement func to update/delete packages by invoking OpenWhisk APIs
 * Implement func to update/delete actions by invoking OpenWhisk APIs
 * Implement "wsktool deploy" to deploy testcase1
