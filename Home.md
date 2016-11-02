@@ -36,7 +36,7 @@ This deploys everything in a package
 The wsktool can use some conventions to install code on behalf of the developer.  This "default" mode can be switched on and off.  When off, the tool operates only on what it reads from the manifest and deployment files.  When on, some conventions can be used which may reduce the items in the manifest file.  The main example of this is for packages and actions.  For example, imagine the following directory structure
 
 ```
-- root
+- whiskproject
    |_ action1.js                      // JS action in default package
    |_ action_source_code.swift        // Swift action in default package
    |_ mypackage1                      // package 
