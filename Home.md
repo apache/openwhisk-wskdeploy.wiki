@@ -28,6 +28,8 @@ This deploys everything in a package
 ###Remove a service
 `wsktool remove -p /User/myProject -/manifestPath -d /deploymentFilePath`
 
+There should be a prompt to confirm removal
+
 ###Generate an empty template
 `wsktool init -n projectName -p /User/projectDir`  (we'll need more flags here to set namespace, etc)
 
