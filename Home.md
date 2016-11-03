@@ -11,6 +11,8 @@ There is a potential set of defaults that can be make some items above optional 
 
 ##Proposed `wsktool` commands:
 
+modes: interactive vs non-interactive (prompt user for missing values, confirmation of actions)
+
 ###Deploy a service
 `wsktool deploy -p /User/myProject -m /manifestPath -d /deploymentFilePath`
 * -p Optional path to project.  Default: current directory
