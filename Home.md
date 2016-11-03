@@ -11,7 +11,9 @@ There is a potential set of defaults that can be make some items above optional 
 
 ##Proposed `wsktool` commands:
 
-modes: interactive vs non-interactive (prompt user for missing values, confirmation of actions)
+modes: 
+     * interactive vs non-interactive (prompt user for missing values, confirmation of actions)
+     * strict vs not strict (use or not use defaults)
 
 ###Deploy a service
 `wsktool deploy -p /User/myProject -m /manifestPath -d /deploymentFilePath`
@@ -39,7 +41,7 @@ There should be a prompt to confirm removal
 
 The wsktool can use some conventions to install code on behalf of the developer.  This "default" mode can be switched on and off.  
 
-`wsktool --use-defaults yes`
+`wsktool --strict yes`
 
 When off, the tool operates only on what it reads from the manifest and deployment files.  When on, some conventions can be used which may reduce the items in the manifest file.  The main example of this is for packages and actions.  For example, imagine the following directory structure
 
