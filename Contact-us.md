@@ -18,7 +18,7 @@ We organize weekly meetings in 2 alternative time slots to discuss the developme
 * Technical discussions
  * Build errors?
  * David's suggestion to separate servicedeployer.go into two layers.
-* Review our progress and our goal in Iteration 1
+* Review the progress in Iteration #1
 
 ### Topics on Nov 1
 * Review the dev plan
