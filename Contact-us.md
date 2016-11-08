@@ -16,7 +16,7 @@ We organize weekly meetings in 2 alternative time slots to discuss the developme
  * Using map: https://github.com/daisy-ycguo/wsktool/blob/update-parser/tests/dat/manifest.yaml
  * Using array: https://github.com/daisy-ycguo/test/blob/master/manifest_full.yml
 * Technical discussions
- * compiler issues?
+ * Build errors?
  * David's suggestion to separate servicedeployer.go into two layers.
 * Review our progress and our goal in Iteration 1
 
