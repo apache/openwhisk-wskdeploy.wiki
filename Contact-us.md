@@ -15,6 +15,7 @@ We organize weekly meetings in 2 alternative time slots to discuss the developme
 * Review sample manifest.yaml ( two options: a map or an array ? )
 * Review our progress and our goal in Iteration 1
 * Technical discussions
+ * compiler issues?
 
 ### Topics on Nov 1
 * Review the dev plan
