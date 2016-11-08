@@ -12,7 +12,9 @@ We organize weekly meetings in 2 alternative time slots to discuss the developme
 * 09:00pm Beijing Time, Tuesday
 
 ### Next meeting on Nov 8
-< propose your topics here >
+* Review sample manifest.yaml ( two options: a map or an array ? )
+* Review our progress and our goal in Iteration 1
+* Technical discussions
 
 ### Topics on Nov 1
 * Review the dev plan
