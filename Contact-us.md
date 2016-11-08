@@ -19,6 +19,7 @@ We organize weekly meetings in 2 alternative time slots to discuss the developme
  * Build errors?
  * David's suggestion to separate servicedeployer.go into two layers.
 * Review the progress in Iteration #1
+* Name change of repo (PCC)
 
 ### Topics on Nov 1
 * Review the dev plan
