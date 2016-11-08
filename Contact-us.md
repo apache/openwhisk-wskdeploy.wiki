@@ -12,7 +12,7 @@ We organize weekly meetings in 2 alternative time slots to discuss the developme
 * 09:00pm Beijing Time, Tuesday
 
 ### Next meeting on Nov 8
-* Review sample manifest.yaml
+* Review sample manifest.yaml. Two options:
  * Using map: https://github.com/daisy-ycguo/wsktool/blob/update-parser/tests/dat/manifest.yaml
  * Using array: https://github.com/daisy-ycguo/test/blob/master/manifest_full.yml
 * Technical discussions
