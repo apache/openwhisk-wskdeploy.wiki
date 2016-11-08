@@ -12,10 +12,13 @@ We organize weekly meetings in 2 alternative time slots to discuss the developme
 * 09:00pm Beijing Time, Tuesday
 
 ### Next meeting on Nov 8
-* Review sample manifest.yaml ( two options: a map or an array ? )
-* Review our progress and our goal in Iteration 1
+* Review sample manifest.yaml
+ * Using map: https://github.com/daisy-ycguo/wsktool/blob/update-parser/tests/dat/manifest.yaml
+ * Using array: https://github.com/daisy-ycguo/test/blob/master/manifest_full.yml
 * Technical discussions
  * compiler issues?
+ * David's suggestion to separate servicedeployer.go into two layers.
+* Review our progress and our goal in Iteration 1
 
 ### Topics on Nov 1
 * Review the dev plan
