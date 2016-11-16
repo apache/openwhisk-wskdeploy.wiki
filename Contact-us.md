@@ -11,7 +11,12 @@ We organize weekly meetings in 2 alternative time slots to discuss the developme
 * 08:00am US Central Time, Tuesday
 * 09:00pm Beijing Time, Tuesday
 
-### Next meeting on Nov 8
+### Topics on Nov 16
+* Review test case 2
+ * Readme: https://github.com/daisy-ycguo/wsktool/blob/update-test2/tests/testcases/triggerrule/README.md
+ * Deployment file: https://github.com/daisy-ycguo/wsktool/blob/update-test2/tests/testcases/triggerrule/deployment.yml
+ 
+### Topics on Nov 8
 * Review sample manifest.yaml. Two options:
  * Using map: https://github.com/daisy-ycguo/wsktool/blob/update-parser/tests/dat/manifest.yaml
  * Using array: https://github.com/daisy-ycguo/test/blob/master/manifest_full.yml
