@@ -64,3 +64,6 @@ When off, the tool operates only on what it reads from the manifest and deployme
 - A minimal project is a directory that contains a single source code file, e.g. helloWorld.swift and (?) manifest/deployment combination
   - As default: filename w/o extension is name of action
   - A subdirectory is used to declare a package.  Contents of the subdirectory are automatically part of the package
+
+### Contributing
+* [Git-guidelines](https://github.com/openwhisk/openwhisk-cli/wiki/Contributing:-Git-guidelines)
