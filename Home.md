@@ -66,4 +66,4 @@ When off, the tool operates only on what it reads from the manifest and deployme
   - A subdirectory is used to declare a package.  Contents of the subdirectory are automatically part of the package
 
 ### Contributing
-* [Git-guidelines](https://github.com/openwhisk/openwhisk-cli/wiki/Contributing:-Git-guidelines)
+* [Git-guidelines](https://github.com/openwhisk/openwhisk-wskdeploy/wiki/Contributing:-Git-guidelines)
